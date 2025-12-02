@@ -10,7 +10,7 @@
 """
 # batalla_naval_final.py
 # Proyecto final - Batalla Naval (archivo único, modular por secciones)
-# Autor: Martín (ordenado y preparado para cambios rápidos en examen)
+# Autor: Martín
 
 # ===============================================================
 # ------------------ INTERFAZ GRÁFICA (TKINTER) -----------------
@@ -589,4 +589,5 @@ def empezar_juego(t1, b1, t2, b2, cond):
 # ---------------------------- MAIN -----------------------------
 # ===============================================================
 if __name__ == "__main__":
+
     iniciar()
